@@ -8,6 +8,11 @@ https://github.com/ibanknatoPrad/newton-dynamics/releases/tag/1.53
 
 <img width="250" height="70" alt="image" src="https://github.com/user-attachments/assets/8ed1309a-1576-4aaf-9965-37f5853787dd" />
 
+[swig.exe link](https://github.com/ibanknatoPrad/newton-dynamics/blob/master/applications/blenderPlugin/pyScene/project_vs2008/swigwin-2.0.0/swig.exe) 
+
+[<img width="144" height="45" alt="image" src="https://github.com/user-attachments/assets/72520b88-c0bc-4539-a9bc-e4abff6b8b17" />
+](https://www.swig.org/download.html)
+
 Newton dynamics is a realistic, cross-platform physics simulation library. It can easily be integrated into games and game engines and provides top of its class performance and simulation stability.
 Ongoing development and a permissive license makes Newton Dynamics a top choice for all kinds of projects from scientific projects to game engines.
 
@@ -49,4 +54,3 @@ See `LICENSE` for the full content of the licenses.
 Authors
 =======
 Newton Dynamics is a project of Julio Jerez and Alain Suero. See `AUTHORS` for a full list of contributors.
-
